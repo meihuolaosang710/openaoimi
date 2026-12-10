@@ -1,0 +1,41 @@
+complexity:
+  active: true
+  LongMethod:
+    active: true
+    threshold: 50
+    ignoreAnnotated: ['Composable']
+  LargeClass:
+    active: true
+    threshold: 500
+  LongParameterList:
+    active: true
+    functionThreshold: 6
+    constructorThreshold: 6
+    ignoreAnnotated: ['Composable']
+  NestedBlockDepth:
+    active: true
+    threshold: 4
+  CyclomaticComplexMethod:
+    active: true
+    threshold: 15
+  TooManyFunctions:
+    active: true
+    thresholdInClasses: 15
+    thresholdInInterfaces: 15
+    thresholdInObjects: 15
+    thresholdInFiles: 20
+
+naming:
+  active: false
+style:
+  active: false
+comments:
+  active: false
+exceptions:
+  active: false
+performance:
+  active: false
+potential-bugs:
+  active: false
+coroutines:
+  active: false
