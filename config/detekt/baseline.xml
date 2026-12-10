@@ -1,0 +1,180 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>CyclomaticComplexMethod:AepCatalog.kt$AepCatalog$fun loadIrLinks(jsonFile: File): Map&lt;Int, List&lt;IrLink&gt;&gt;</ID>
+    <ID>CyclomaticComplexMethod:AepCatalog.kt$AepCatalog$fun parseRecommendBase( recommendBaseDir: File, jsonFile: File, irDir: File, ): ParseResult?</ID>
+    <ID>CyclomaticComplexMethod:CurrentLyricLineResolver.kt$CurrentLyricLineResolver$fun resolve( syncedLyrics: SyncedLyrics?, timeMs: Int, lastMatchedIndex: Int, ): LyricLineResolveResult</ID>
+    <ID>CyclomaticComplexMethod:DesktopLyricsOverlayService.kt$DesktopLyricsOverlayService$private fun renderOverlay(force: Boolean = false)</ID>
+    <ID>CyclomaticComplexMethod:DownloadFileNamer.kt$DownloadFileNamer$internal fun extensionForAudioFormat(format: String): String?</ID>
+    <ID>CyclomaticComplexMethod:DownloadLyricWriter.kt$DownloadLyricWriter$private fun parseQqMusicKaraoke(content: String): List&lt;KaraokeLine&gt;</ID>
+    <ID>CyclomaticComplexMethod:DownloadScreen.kt$@Composable fun DownloadScreen()</ID>
+    <ID>CyclomaticComplexMethod:DownloadTaskExecutor.kt$DownloadTaskExecutor$fun execute(task: DownloadTask)</ID>
+    <ID>CyclomaticComplexMethod:HomePlaylistRepository.kt$HomePlaylistRepository$suspend fun getCategoryPlaylistsByTag( context: Context, tagId: String, page: Int = 1, ): List&lt;HomePlaylistItem&gt;</ID>
+    <ID>CyclomaticComplexMethod:HomePlaylistRepository.kt$HomePlaylistRepository$suspend fun getRecommendPlaylists( context: Context, forceRefresh: Boolean = false, ): List&lt;HomePlaylistItem&gt;</ID>
+    <ID>CyclomaticComplexMethod:HomeRankRepository.kt$HomeRankRepository$suspend fun getRankCharts( context: Context, forceRefresh: Boolean = false, ): List&lt;HomeRankChart&gt;</ID>
+    <ID>CyclomaticComplexMethod:HomeRepository.kt$HomeRepository$suspend fun getDaily30Songs(context: Context): List&lt;SongInfo&gt;</ID>
+    <ID>CyclomaticComplexMethod:HomeRepository.kt$HomeRepository$suspend fun getDailyRecommendSongs( context: Context, forceRefresh: Boolean = false, ): List&lt;SongInfo&gt;</ID>
+    <ID>CyclomaticComplexMethod:HomeScreen.kt$@Composable fun HomeScreen( playerViewModel: PlayerViewModel, onSearchClick: (String?) -&gt; Unit, homeViewModel: HomeViewModel = viewModel(), modifier: Modifier = Modifier, )</ID>
+    <ID>CyclomaticComplexMethod:HybridDns.kt$HybridDns$override fun lookup(hostname: String): List&lt;InetAddress&gt;</ID>
+    <ID>CyclomaticComplexMethod:LocalPlaylistStore.kt$LocalPlaylistStore$fun getSongsForPlaylist(playlistId: String): List&lt;SongInfo&gt;</ID>
+    <ID>CyclomaticComplexMethod:LyricsParser.kt$LyricsParser$private fun parseInternal( sanitizedInfo: LyricInfo, options: LyricsParseOptions, ): SyncedLyrics?</ID>
+    <ID>CyclomaticComplexMethod:PlaybackEnginePlaySong.kt$internal fun MusicPlayerEngine.playSongInternal( song: SongInfo, platformId: Int, quality: String? = null, seekToMs: Long = 0L, sourceType: Int = 0, autoPlay: Boolean = true, isRefresh: Boolean = false, )</ID>
+    <ID>CyclomaticComplexMethod:PlaybackEnginePlayback.kt$internal fun MusicPlayerEngine.playLocalFileInternal(path: String)</ID>
+    <ID>CyclomaticComplexMethod:PlaybackEnginePlayback.kt$internal fun MusicPlayerEngine.qmErrorLabel(what: Int): String</ID>
+    <ID>CyclomaticComplexMethod:PlayerControls.kt$@Composable internal fun SaltPlayerControls( viewModel: PlayerViewModel, palette: PlayerPalette, isCompactWindow: Boolean, onShowSoundEffectSheet: () -&gt; Unit, onShowMoreSheet: () -&gt; Unit, onShowPlaylist: () -&gt; Unit, )</ID>
+    <ID>CyclomaticComplexMethod:PlayerCoverCard.kt$@Composable internal fun PlayerCoverCard( coverUrl: String?, songKey: String, requiredSizePx: Int = 0, onSwitchProgress: (Float) -&gt; Unit = {}, modifier: Modifier = Modifier, )</ID>
+    <ID>CyclomaticComplexMethod:PlayerCoverPage.kt$@Composable internal fun PlayerCoverPage( currentSong: SongInfo?, isCompactWindow: Boolean, currentLyricIndexLiveData: StateFlow&lt;Int&gt;, syncedLyrics: SyncedLyrics?, onLyricsClick: () -&gt; Unit, onCoverSwitchProgress: (Float) -&gt; Unit = {}, modifier: Modifier = Modifier, )</ID>
+    <ID>CyclomaticComplexMethod:PlayerOverlays.kt$@Composable internal fun PlayerOverlayHost( playbackError: String?, isDark: Boolean, errorScrollState: ScrollState, showSleepDialog: Boolean, showSoundEffectSheet: Boolean, showMoreSheet: Boolean, showAddToPlaylistSheet: Boolean, showNewPlaylistDialog: Boolean, showCurrentPlaylistSheet: Boolean, onDismissPlaybackError: () -&gt; Unit, onCopyPlaybackError: (String) -&gt; Unit, sleepSheet: @Composable () -&gt; Unit, soundEffectSheet: @Composable () -&gt; Unit, moreSheet: @Composable () -&gt; Unit, addToPlaylistSheet: @Composable () -&gt; Unit, newPlaylistDialog: @Composable () -&gt; Unit, playlistSheet: @Composable () -&gt; Unit, )</ID>
+    <ID>CyclomaticComplexMethod:PlayerPalette.kt$private fun extractPalette( bitmap: Bitmap?, fallbackMain: Color, isDark: Boolean = false, ): PlayerPalette</ID>
+    <ID>CyclomaticComplexMethod:PlayerScreen.kt$@Suppress("DEPRECATION") // LocalClipboardManager and saltConfigs() are deprecated; migration changes clipboard/color construction paths, keep as-is. @Composable fun PlayerScreen( onBackClick: () -&gt; Unit, viewModel: PlayerViewModel = viewModel(), )</ID>
+    <ID>CyclomaticComplexMethod:PlaylistScreen.kt$@Composable fun PlaylistScreen( playerViewModel: PlayerViewModel, playlistViewModel: PlaylistViewModel = viewModel(), )</ID>
+    <ID>CyclomaticComplexMethod:PlaylistSheet.kt$@Composable internal fun PlaylistSheet( show: Boolean, onDismiss: () -&gt; Unit, viewModel: PlayerViewModel, currentSong: SongInfo?, queueVersion: Int, onQueueChanged: () -&gt; Unit, )</ID>
+    <ID>CyclomaticComplexMethod:PrefetchController.kt$PrefetchController$fun prefetchNextUrl()</ID>
+    <ID>CyclomaticComplexMethod:PrefetchController.kt$PrefetchController$fun startPreCacheNextHead()</ID>
+    <ID>CyclomaticComplexMethod:QmDataSourceAdapter.kt$QmDataSourceAdapter$override fun readAt( position: Long, buffer: ByteArray?, offset: Int, length: Int, ): Int</ID>
+    <ID>CyclomaticComplexMethod:QrcConverter.kt$QrcConverter$private fun scanQrcWordTimes(s: String): List&lt;QrcWordTime&gt;</ID>
+    <ID>CyclomaticComplexMethod:RecognizeEngine.kt$RecognizeEngine$private fun parseResponse(text: String): RecognizeOutcome</ID>
+    <ID>CyclomaticComplexMethod:ReplaceRules.kt$ReplaceRules.Companion$fun parse(json: JSONObject): ReplaceRules</ID>
+    <ID>CyclomaticComplexMethod:ResumableDownloader.kt$ResumableDownloader$suspend fun downloadResumable( url: String, tempFile: File, client: OkHttpClient, bufferSize: Int = 64 * 1024, onProgress: (downloadedBytes: Long, totalBytes: Long, speedBytesPerSec: Long) -&gt; Unit, ): Boolean</ID>
+    <ID>CyclomaticComplexMethod:ResumableDownloader.kt$ResumableDownloader$suspend fun downloadToFile( url: String, destFile: File, client: OkHttpClient, onProgress: ((Int) -&gt; Unit)? = null, ): Boolean</ID>
+    <ID>CyclomaticComplexMethod:RliteHttp.kt$RliteHttp$internal suspend fun uniRequest( context: Context, comm: JSONObject, module: String, method: String, param: JSONObject, platform: String? = null, songMid: String? = null, songHash: String? = null, baseUrlOverride: String? = null, ): JSONObject</ID>
+    <ID>CyclomaticComplexMethod:RliteUiController.kt$RliteUiController$fun runStartup(activity: AppCompatActivity)</ID>
+    <ID>CyclomaticComplexMethod:SearchScreen.kt$@Composable fun SearchScreen( playerViewModel: PlayerViewModel, initialKeyword: String? = null, onBack: (() -&gt; Unit)? = null, )</ID>
+    <ID>CyclomaticComplexMethod:SecondRouter.kt$SecondRouter$private suspend fun refreshLocked( context: Context, force: Boolean, ): Boolean</ID>
+    <ID>CyclomaticComplexMethod:SettingsScreen.kt$@Composable fun SettingsScreen(onBack: (() -&gt; Unit)? = null)</ID>
+    <ID>CyclomaticComplexMethod:SongIdentity.kt$fun isSameSongForPlaylist( s1: SongInfo?, s2: SongInfo?, ): Boolean</ID>
+    <ID>CyclomaticComplexMethod:SourceMatcher.kt$SourceMatcher$internal fun pickBestMatch( list: List&lt;SongInfo&gt;, target: SongInfo, ): SongInfo?</ID>
+    <ID>CyclomaticComplexMethod:SourceSwitchCoordinator.kt$SourceSwitchCoordinator$private suspend fun tryResolveCandidate( candidate: SongInfo, platformId: Int, requestedQuality: String?, isRefresh: Boolean, originalSong: SongInfo, originalPlatformId: Int, ): ResolveAttempt</ID>
+    <ID>CyclomaticComplexMethod:SuperSoundAudioProcessor.kt$SuperSoundAudioProcessor$override fun queueInput(inputBuffer: ByteBuffer)</ID>
+    <ID>CyclomaticComplexMethod:TmeMusicSource.kt$TmeMusicSource$suspend fun probeRomaCandidates( idOrMid: String, out: LyricProbeSink, )</ID>
+    <ID>CyclomaticComplexMethod:TraceLog.kt$TraceLog$private fun prune(root: File?)</ID>
+    <ID>LongMethod:AepCatalog.kt$AepCatalog$fun parseRecommendBase( recommendBaseDir: File, jsonFile: File, irDir: File, ): ParseResult?</ID>
+    <ID>LongMethod:AutoSourceSwitch.kt$AutoSourceSwitch$suspend fun findCandidates( context: Context?, target: SongInfo, targetPlatformId: Int, excludePlatforms: Set&lt;Int&gt; = emptySet(), ): List&lt;Candidate&gt;</ID>
+    <ID>LongMethod:BindResultDialog.kt$fun showBindResultDialog( activity: AppCompatActivity, response: RliteBindResponse, )</ID>
+    <ID>LongMethod:DesktopLyricsOverlayService.kt$DesktopLyricsOverlayService$private fun observePlayerState()</ID>
+    <ID>LongMethod:DesktopLyricsOverlayService.kt$DesktopLyricsOverlayService$private fun renderOverlay(force: Boolean = false)</ID>
+    <ID>LongMethod:DesktopLyricsOverlayService.kt$DesktopLyricsOverlayService$private fun setupOverlayView(binding: ViewDesktopLyricsOverlayBinding)</ID>
+    <ID>LongMethod:DownloadLyricWriter.kt$DownloadLyricWriter$internal fun convertToSaltLrc(lyricInfo: LyricInfo): String</ID>
+    <ID>LongMethod:DownloadQueue.kt$DownloadQueue$fun startDownload( song: SongInfo, platformId: Int, quality: String, ): DownloadStartResult</ID>
+    <ID>LongMethod:DownloadTaskExecutor.kt$DownloadTaskExecutor$fun execute(task: DownloadTask)</ID>
+    <ID>LongMethod:DownloadTaskStore.kt$DownloadTaskStore$fun loadTasks(): List&lt;DownloadTask&gt;</ID>
+    <ID>LongMethod:HomePlaylistRepository.kt$HomePlaylistRepository$suspend fun getRecommendPlaylists( context: Context, forceRefresh: Boolean = false, ): List&lt;HomePlaylistItem&gt;</ID>
+    <ID>LongMethod:HomeRankRepository.kt$HomeRankRepository$suspend fun getRankCharts( context: Context, forceRefresh: Boolean = false, ): List&lt;HomeRankChart&gt;</ID>
+    <ID>LongMethod:HybridDns.kt$HybridDns$override fun lookup(hostname: String): List&lt;InetAddress&gt;</ID>
+    <ID>LongMethod:ImageLoaderFactory.kt$ImageLoaderFactory$fun create(context: PlatformContext): ImageLoader</ID>
+    <ID>LongMethod:LocalPlaylistStore.kt$LocalPlaylistStore$fun getSongsForPlaylist(playlistId: String): List&lt;SongInfo&gt;</ID>
+    <ID>LongMethod:LyricsParser.kt$LyricsParser$private fun parseInternal( sanitizedInfo: LyricInfo, options: LyricsParseOptions, ): SyncedLyrics?</ID>
+    <ID>LongMethod:PerfConfigManager.kt$PerfConfigManager$private fun buildConfig( defaults: JSONObject, model: JSONObject?, ): PerfRenderConfig</ID>
+    <ID>LongMethod:PerformanceDebugUiManager.kt$PerformanceDebugUiManager.Session$fun start()</ID>
+    <ID>LongMethod:PlaybackEngineKernelState.kt$internal fun MusicPlayerEngine.handleKernelError( errorName: String, detail: String, isRetryable: Boolean, qmWhat: Int = 0, qmExtra: Int = 0, )</ID>
+    <ID>LongMethod:PlaybackEngineKernelState.kt$internal fun MusicPlayerEngine.handleKernelReady()</ID>
+    <ID>LongMethod:PlaybackEnginePlaySong.kt$internal fun MusicPlayerEngine.playSongInternal( song: SongInfo, platformId: Int, quality: String? = null, seekToMs: Long = 0L, sourceType: Int = 0, autoPlay: Boolean = true, isRefresh: Boolean = false, )</ID>
+    <ID>LongMethod:PlaybackEnginePlayback.kt$internal fun MusicPlayerEngine.initInternal(context: Context)</ID>
+    <ID>LongMethod:PlaybackEnginePlayback.kt$internal fun MusicPlayerEngine.playLocalFileInternal(path: String)</ID>
+    <ID>LongMethod:PlaybackEnginePlayback.kt$internal fun MusicPlayerEngine.resumeInternal()</ID>
+    <ID>LongMethod:PlaybackEnginePlayback.kt$internal fun MusicPlayerEngine.startProgressTracking()</ID>
+    <ID>LongMethod:PlaybackNotificationFactory.kt$PlaybackNotificationFactory$fun build( context: Context, song: SongInfo?, isPlaying: Boolean, loadPhase: PlaybackLoadPhase, coverBitmap: Bitmap?, isDesktopLyricsActive: Boolean, isDesktopLyricsLocked: Boolean, mediaSessionToken: MediaSession.Token?, actions: Actions, ): Notification</ID>
+    <ID>LongMethod:PlaybackNotificationFactory.kt$PlaybackNotificationFactory$private fun buildDesktopLyricsActionBitmap( context: Context, isDesktopLyricsActive: Boolean, isDesktopLyricsLocked: Boolean, ): Bitmap</ID>
+    <ID>LongMethod:PlayerBackgroundManager.kt$PlayerBackgroundManager$private fun IntArray.blurPass( w: Int, h: Int, radius: Int, tmp: IntArray, )</ID>
+    <ID>LongMethod:PlayerPalette.kt$private fun extractPalette( bitmap: Bitmap?, fallbackMain: Color, isDark: Boolean = false, ): PlayerPalette</ID>
+    <ID>LongMethod:PrefetchController.kt$PrefetchController$fun startPreCache( song: SongInfo, quality: String, url: String, cacheKey: String, sourceType: Int, platformId: Int, idToUse: String, fromPosition: Long = 0L, )</ID>
+    <ID>LongMethod:PrefetchController.kt$PrefetchController$fun startPreCacheNextHead()</ID>
+    <ID>LongMethod:RecognizeEngine.kt$RecognizeEngine$fun report( feature: RecognizeFeature, durationMs: Int, ): RecognizeOutcome</ID>
+    <ID>LongMethod:RecognizeEngine.kt$RecognizeEngine$private fun parseResponse(text: String): RecognizeOutcome</ID>
+    <ID>LongMethod:RecognizeRecorder.kt$RecognizeRecorder$private fun runLoop()</ID>
+    <ID>LongMethod:ReplaceRules.kt$ReplaceRules.Companion$fun parse(json: JSONObject): ReplaceRules</ID>
+    <ID>LongMethod:ResumableDownloader.kt$ResumableDownloader$suspend fun downloadResumable( url: String, tempFile: File, client: OkHttpClient, bufferSize: Int = 64 * 1024, onProgress: (downloadedBytes: Long, totalBytes: Long, speedBytesPerSec: Long) -&gt; Unit, ): Boolean</ID>
+    <ID>LongMethod:ResumableDownloader.kt$ResumableDownloader$suspend fun downloadToFile( url: String, destFile: File, client: OkHttpClient, onProgress: ((Int) -&gt; Unit)? = null, ): Boolean</ID>
+    <ID>LongMethod:RliteHttp.kt$RliteHttp$internal suspend fun uniRequest( context: Context, comm: JSONObject, module: String, method: String, param: JSONObject, platform: String? = null, songMid: String? = null, songHash: String? = null, baseUrlOverride: String? = null, ): JSONObject</ID>
+    <ID>LongMethod:RliteHttp.kt$RliteHttp$private fun buildException( statusCode: Int?, body: JSONObject, ): RliteApiException</ID>
+    <ID>LongMethod:RliteUiController.kt$RliteUiController$fun runStartup(activity: AppCompatActivity)</ID>
+    <ID>LongMethod:SecondRouter.kt$SecondRouter$private suspend fun refreshLocked( context: Context, force: Boolean, ): Boolean</ID>
+    <ID>LongMethod:SourceSwitchCoordinator.kt$SourceSwitchCoordinator$private suspend fun tryResolveCandidate( candidate: SongInfo, platformId: Int, requestedQuality: String?, isRefresh: Boolean, originalSong: SongInfo, originalPlatformId: Int, ): ResolveAttempt</ID>
+    <ID>LongMethod:SourceSwitchCoordinator.kt$SourceSwitchCoordinator$suspend fun resolve( originalSong: SongInfo, originalPlatformId: Int, requestedQuality: String?, isRefresh: Boolean, requestToken: Long, ): ResolvedSource?</ID>
+    <ID>LongMethod:SuperResolutionManager.kt$SuperResolutionManager$fun obtainSrEffect( context: Context, quality: String?, bitrate: Int = 800, ): IAudioListener?</ID>
+    <ID>LongMethod:SuperSoundAudioProcessor.kt$SuperSoundAudioProcessor$override fun queueInput(inputBuffer: ByteBuffer)</ID>
+    <ID>LongMethod:SuperSoundBootstrap.kt$SuperSoundBootstrap$fun warmUp(context: Context)</ID>
+    <ID>LongMethod:SuperSoundEffectRepository.kt$SuperSoundEffectRepository$fun selectAep(effect: AepEffect): Boolean</ID>
+    <ID>LongMethod:TmeMusicSource.kt$TmeMusicSource$suspend fun probeRomaCandidates( idOrMid: String, out: LyricProbeSink, )</ID>
+    <ID>LongMethod:UpdateDialog.kt$fun showUpdateDialog( activity: AppCompatActivity, info: RliteUpgradeInfo, manual: Boolean, )</ID>
+    <ID>LongParameterList:AepIrResolver.kt$AepIrResolver$( manifest: File, irDir: File, missing: List&lt;String&gt;, effectId: Int, effectName: String, onStatus: (downloading: Boolean, message: String) -&gt; Unit, )</ID>
+    <ID>LongParameterList:AoimiHttp.kt$AoimiHttp$( url: String, method: String, headersRaw: String?, body: ByteArray?, connectTimeoutMs: Int, readTimeoutMs: Int, statusOut: IntArray, )</ID>
+    <ID>LongParameterList:AudioEffectController.kt$AudioEffectController$( private val contextProvider: () -&gt; Context?, private val processor: SuperSoundAudioProcessor, private val qmSound: QmSuperSoundListener, private val repository: SuperSoundEffectRepository, private val isQmKernel: () -&gt; Boolean, private val kernelLabel: () -&gt; String, private val qmKernelProvider: () -&gt; QmPlaybackKernel?, private val currentQualityProvider: () -&gt; String, private val srListenerProvider: () -&gt; IAudioListener?, private val onSrListenerChanged: (IAudioListener?) -&gt; Unit, private val isPlaying: () -&gt; Boolean, private val resumeOnAudioFocusGain: () -&gt; Boolean, private val onResumeOnAudioFocusGainChanged: (Boolean) -&gt; Unit, private val pauseWithoutAbandonFocus: () -&gt; Unit, private val resume: () -&gt; Unit, )</ID>
+    <ID>LongParameterList:AutoSourceSwitchTest.kt$AutoSourceSwitchTest$( title: String?, artist: String?, album: String? = null, interval: String? = null, platformId: Int = -1, mid: String? = null, songId: String? = null, )</ID>
+    <ID>LongParameterList:DownloadCoverSaver.kt$DownloadCoverSaver$( context: Context, song: SongInfo, platformId: Int, downloadDir: File, baseName: (SongInfo) -&gt; String, resolveRequestId: (SongInfo, Int) -&gt; String?, )</ID>
+    <ID>LongParameterList:DownloadCoverSaver.kt$DownloadCoverSaver$( context: Context, song: SongInfo, platformId: Int, taskId: String, writeMetadata: Boolean, resolveRequestId: (SongInfo, Int) -&gt; String?, download: suspend (String, File) -&gt; Boolean, )</ID>
+    <ID>LongParameterList:DownloadFileCleaner.kt$DownloadFileCleaner$( id: String, allTasks: List&lt;DownloadTask&gt;, baseName: (SongInfo) -&gt; String, audioFile: (SongInfo, String) -&gt; File, lyricFile: (SongInfo, String) -&gt; File, onRemoved: (String) -&gt; Unit, )</ID>
+    <ID>LongParameterList:DownloadRepository.kt$DownloadRepository$( id: String, progress: Int, downloadedBytes: Long, totalBytes: Long, speedBytesPerSec: Long, persist: Boolean = false, )</ID>
+    <ID>LongParameterList:DownloadTaskExecutor.kt$DownloadTaskHost$( id: String, progress: Int, downloadedBytes: Long, totalBytes: Long, speedBytesPerSec: Long, persist: Boolean, )</ID>
+    <ID>LongParameterList:HomeBrowseViewModel.kt$HomeBrowseViewModel$( title: String, subtitle: String, description: String, coverUrl: String = "", songs: List&lt;SongInfo&gt; = emptyList(), isLoading: Boolean, )</ID>
+    <ID>LongParameterList:MediaSessionController.kt$MediaSessionActions$( val play: () -&gt; Unit, val pause: () -&gt; Unit, val next: () -&gt; Unit, val previous: () -&gt; Unit, val seekTo: (Long) -&gt; Unit, val stop: () -&gt; Unit, val togglePlayPause: () -&gt; Unit, )</ID>
+    <ID>LongParameterList:MusicPlayerEngine.kt$MusicPlayerEngine$( song: SongInfo, platformId: Int, quality: String? = null, seekToMs: Long = 0L, sourceType: Int = 0, autoPlay: Boolean = true, isRefresh: Boolean = false, )</ID>
+    <ID>LongParameterList:MusicSource.kt$MusicSource$( songId: String, qrc: Boolean = true, roma: Boolean = true, trans: Boolean = true, yrc: Boolean = true, crypt: Boolean = true, )</ID>
+    <ID>LongParameterList:PlatformData.kt$PlatformData$( context: Context?, platform: Int, songId: String, qrc: Boolean = true, roma: Boolean = true, trans: Boolean = true, yrc: Boolean = true, crypt: Boolean = true, )</ID>
+    <ID>LongParameterList:PlatformData.kt$PlatformData$( platform: Int, songId: String, qrc: Boolean = true, roma: Boolean = true, trans: Boolean = true, yrc: Boolean = true, crypt: Boolean = true, )</ID>
+    <ID>LongParameterList:PlaybackEnginePlaySong.kt$( song: SongInfo, platformId: Int, quality: String? = null, seekToMs: Long = 0L, sourceType: Int = 0, autoPlay: Boolean = true, isRefresh: Boolean = false, )</ID>
+    <ID>LongParameterList:PlaybackNotificationFactory.kt$PlaybackNotificationFactory$( context: Context, song: SongInfo?, isPlaying: Boolean, loadPhase: PlaybackLoadPhase, coverBitmap: Bitmap?, isDesktopLyricsActive: Boolean, isDesktopLyricsLocked: Boolean, mediaSessionToken: MediaSession.Token?, actions: Actions, )</ID>
+    <ID>LongParameterList:PlayerPalette.kt$PlayerPalette$( val main: Color, val accent: Color, val flowing: Color, val textPrimary: Color, val textSecondary: Color, val scrimTop: Color, val scrimBottom: Color, val isDark: Boolean = false, )</ID>
+    <ID>LongParameterList:PrefetchController.kt$PrefetchController$( song: SongInfo, quality: String, url: String, cacheKey: String, sourceType: Int, platformId: Int, idToUse: String, fromPosition: Long = 0L, )</ID>
+    <ID>LongParameterList:QmKernelCallbacks.kt$QmKernelCallbacks$( private val isStale: (Int) -&gt; Boolean, private val hasErrorProvider: () -&gt; Boolean, private val kernelName: () -&gt; String, private val onPreparedEvent: () -&gt; Unit, private val onStartedEvent: () -&gt; Unit, private val onBufferingEvent: () -&gt; Unit, private val onEndedEvent: () -&gt; Unit, private val onErrorEvent: ( errorName: String, detail: String, isRetryable: Boolean, qmWhat: Int, qmExtra: Int, ) -&gt; Unit, private val errorLabel: (Int) -&gt; String, private val retryableError: (Int, Int) -&gt; Boolean, private val scope: CoroutineScope, )</ID>
+    <ID>LongParameterList:RliteApi.kt$RliteApi$( context: Context, comm: JSONObject, module: String, method: String, param: JSONObject, platform: String? = null, songMid: String? = null, songHash: String? = null, baseUrlOverride: String? = null, )</ID>
+    <ID>LongParameterList:RliteApi.kt$RliteApi$( context: Context, module: String, method: String, param: JSONObject, platform: String? = null, songMid: String? = null, songHash: String? = null, )</ID>
+    <ID>LongParameterList:RliteHttp.kt$RliteHttp$( context: Context, comm: JSONObject, module: String, method: String, param: JSONObject, platform: String? = null, songMid: String? = null, songHash: String? = null, baseUrlOverride: String? = null, )</ID>
+    <ID>LongParameterList:RliteHttp.kt$RliteHttp$( context: Context, module: String, method: String, param: JSONObject, signer: (String) -&gt; String, platform: String? = null, songMid: String? = null, songHash: String? = null, )</ID>
+    <ID>LongParameterList:SongInfoMergeTest.kt$SongInfoMergeTest$( title: String? = null, artist: String? = null, album: String? = null, mid: String? = null, songId: String? = null, coverUrl: String? = null, interval: String? = null, duration: Long = 0L, qualityNames: Array&lt;String&gt;? = null, qualitySizes: Array&lt;String&gt;? = null, platformId: Int = -1, )</ID>
+    <ID>LongParameterList:SourceSwitchCoordinator.kt$SourceSwitchCoordinator$( candidate: SongInfo, platformId: Int, requestedQuality: String?, isRefresh: Boolean, originalSong: SongInfo, originalPlatformId: Int, )</ID>
+    <ID>LongParameterList:SourceSwitchCoordinator.kt$SourceSwitchCoordinator$( private val contextProvider: () -&gt; android.content.Context?, private val isRequestActive: (Long) -&gt; Boolean, private val defaultQualityProvider: () -&gt; String, private val resolveRequestId: (SongInfo, Int) -&gt; String?, private val resolveQuality: (String, SongInfo) -&gt; String, private val cacheKey: (Int, String?, String?) -&gt; String, )</ID>
+    <ID>NestedBlockDepth:AoimiHttp.kt$AoimiHttp$@JvmStatic fun executeNative( url: String, method: String, headersRaw: String?, body: ByteArray?, connectTimeoutMs: Int, readTimeoutMs: Int, statusOut: IntArray, ): ByteArray?</ID>
+    <ID>NestedBlockDepth:CacheStore.kt$CacheStore$fun removeUrl( id: String, removeAudioSpans: Boolean = true, )</ID>
+    <ID>NestedBlockDepth:CurrentLyricLineResolver.kt$CurrentLyricLineResolver$fun resolve( syncedLyrics: SyncedLyrics?, timeMs: Int, lastMatchedIndex: Int, ): LyricLineResolveResult</ID>
+    <ID>NestedBlockDepth:DownloadTaskStore.kt$DownloadTaskStore$fun loadTasks(): List&lt;DownloadTask&gt;</ID>
+    <ID>NestedBlockDepth:HybridDns.kt$HybridDns$override fun lookup(hostname: String): List&lt;InetAddress&gt;</ID>
+    <ID>NestedBlockDepth:HybridDns.kt$HybridDns$private fun resolveViaDoh(hostname: String): Entry?</ID>
+    <ID>NestedBlockDepth:LocalPlaylistStore.kt$LocalPlaylistStore$fun getSongsForPlaylist(playlistId: String): List&lt;SongInfo&gt;</ID>
+    <ID>NestedBlockDepth:LocalPlaylistStore.kt$LocalPlaylistStore$fun loadAllPlaylistsBlocking(): List&lt;LocalPlaylist&gt;</ID>
+    <ID>NestedBlockDepth:LocalPlaylistStore.kt$LocalPlaylistStore$private fun ensureQualitySizesColumn(context: Context)</ID>
+    <ID>NestedBlockDepth:PlaybackStateStore.kt$PlaybackStateStore$fun load(includePlaylist: Boolean = true): PlaybackState?</ID>
+    <ID>NestedBlockDepth:PlaybackStateStore.kt$PlaybackStateStore$fun loadPlaylist(): List&lt;SongInfo&gt;</ID>
+    <ID>NestedBlockDepth:RecognizeController.kt$RecognizeController$private fun ensureModel(context: Context): String?</ID>
+    <ID>NestedBlockDepth:ReplaceRules.kt$ReplaceRules.Companion$fun parse(json: JSONObject): ReplaceRules</ID>
+    <ID>NestedBlockDepth:ResumableDownloader.kt$ResumableDownloader$fun downloadToFileBlocking( url: String, destFile: File, client: OkHttpClient, onProgress: ((Int) -&gt; Unit)? = null, ): Boolean</ID>
+    <ID>NestedBlockDepth:SuperSoundAudioProcessor.kt$SuperSoundAudioProcessor$override fun queueInput(inputBuffer: ByteBuffer)</ID>
+    <ID>TooManyFunctions:AudioEffectController.kt$AudioEffectController</ID>
+    <ID>TooManyFunctions:CacheCleaner.kt$CacheCleaner</ID>
+    <ID>TooManyFunctions:CacheStore.kt$CacheStore : CacheCleanerHost</ID>
+    <ID>TooManyFunctions:CurrentLyricLineResolverTest.kt$CurrentLyricLineResolverTest</ID>
+    <ID>TooManyFunctions:DesktopLyricsOverlayService.kt$DesktopLyricsOverlayService : LifecycleServiceSavedStateRegistryOwnerViewModelStoreOwner</ID>
+    <ID>TooManyFunctions:DownloadRepository.kt$DownloadRepository</ID>
+    <ID>TooManyFunctions:DownloadRepositoryTest.kt$DownloadRepositoryTest</ID>
+    <ID>TooManyFunctions:DownloadViewModel.kt$DownloadViewModel : AndroidViewModel</ID>
+    <ID>TooManyFunctions:HomeBrowseViewModel.kt$HomeBrowseViewModel : AndroidViewModel</ID>
+    <ID>TooManyFunctions:KernelRouter.kt$KernelRouter</ID>
+    <ID>TooManyFunctions:LocalPlaylistRepository.kt$LocalPlaylistRepository</ID>
+    <ID>TooManyFunctions:LocalPlaylistStore.kt$LocalPlaylistStore</ID>
+    <ID>TooManyFunctions:Log.kt$Log</ID>
+    <ID>TooManyFunctions:LyricSanitizerTest.kt$LyricSanitizerTest</ID>
+    <ID>TooManyFunctions:LyricsParserTest.kt$LyricsParserTest</ID>
+    <ID>TooManyFunctions:MusicPlayerEngine.kt$MusicPlayerEngine</ID>
+    <ID>TooManyFunctions:PlaybackEngineKernelOps.kt$com.aoimi.music.playback.PlaybackEngineKernelOps.kt</ID>
+    <ID>TooManyFunctions:PlaybackEnginePlayback.kt$com.aoimi.music.playback.PlaybackEnginePlayback.kt</ID>
+    <ID>TooManyFunctions:PlayerViewModel.kt$PlayerViewModel : ViewModel</ID>
+    <ID>TooManyFunctions:PlaylistViewModel.kt$PlaylistViewModel : AndroidViewModel</ID>
+    <ID>TooManyFunctions:QmPlaybackKernel.kt$QmPlaybackKernel</ID>
+    <ID>TooManyFunctions:QmSuperSoundListener.kt$QmSuperSoundListener : IAudioListener</ID>
+    <ID>TooManyFunctions:QualityLabelsTest.kt$QualityLabelsTest</ID>
+    <ID>TooManyFunctions:ReplaceRulesTest.kt$ReplaceRulesTest</ID>
+    <ID>TooManyFunctions:RliteApi.kt$RliteApi</ID>
+    <ID>TooManyFunctions:RliteContent.kt$RliteContent</ID>
+    <ID>TooManyFunctions:RliteSupport.kt$RliteSupport</ID>
+    <ID>TooManyFunctions:SearchViewModel.kt$SearchViewModel : AndroidViewModel</ID>
+    <ID>TooManyFunctions:SecondRouter.kt$SecondRouter</ID>
+    <ID>TooManyFunctions:SongInfoMergeTest.kt$SongInfoMergeTest</ID>
+    <ID>TooManyFunctions:SuperSoundAudioProcessor.kt$SuperSoundAudioProcessor : BaseAudioProcessor</ID>
+    <ID>TooManyFunctions:SuperSoundEffectRepository.kt$SuperSoundEffectRepository</ID>
+    <ID>TooManyFunctions:SuperSoundEffectRepositoryTest.kt$SuperSoundEffectRepositoryTest</ID>
+    <ID>TooManyFunctions:TmeMusicSourceTest.kt$TmeMusicSourceTest</ID>
+    <ID>TooManyFunctions:TmeSdk.kt$TmeSdk</ID>
+    <ID>TooManyFunctions:TraceLog.kt$TraceLog</ID>
+  </CurrentIssues>
+</SmellBaseline>
