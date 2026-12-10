@@ -1,0 +1,53 @@
+{
+  "configVersion": 3,
+  "defaults": {
+    "fps": 144,
+    "lineSyncTickMs": 90,
+    "lineDriftResetMs": 90,
+    "useBlurEffect": false,
+    "enableAwesomeAnimation": false,
+    "useLayerMaskHighlight": true,
+    "enableAdvancedGlyphFx": false,
+    "glyphStretchMode": "none",
+    "glyphStretchScaleX": 1.18,
+    "glyphStretchScaleY": 0.96,
+    "glyphFloatOffsetPx": 2.5,
+    "enableBreathingDots": false,
+    "introBreathingMinGapMs": 500,
+    "interludeBreathingMinGapMs": 3500,
+    "breathingDotsNumber": 3,
+    "breathingDotSizeDp": 14.0,
+    "breathingDotMarginDp": 11.0,
+    "breathingEnterDurationMs": 3000,
+    "breathingPreExitStillDurationMs": 200,
+    "breathingPreExitDipAndRiseDurationMs": 3000,
+    "breathingExitDurationMs": 200,
+    "blendMode": "src_over"
+  },
+  "models": {
+    "TEST-TEST": {
+      "fps": 30,
+      "lineSyncTickMs": 140,
+      "lineDriftResetMs": 150,
+      "useBlurEffect": false,
+      "enableAwesomeAnimation": false,
+      "useLayerMaskHighlight": false,
+      "enableAdvancedGlyphFx": false,
+      "glyphStretchMode": "none",
+      "glyphStretchScaleX": 1.0,
+      "glyphStretchScaleY": 1.0,
+      "glyphFloatOffsetPx": 0.0,
+      "enableBreathingDots": true,
+      "introBreathingMinGapMs": 1000,
+      "interludeBreathingMinGapMs": 1000,
+      "breathingDotsNumber": 3,
+      "breathingDotSizeDp": 14.0,
+      "breathingDotMarginDp": 10.0,
+      "breathingEnterDurationMs": 2600,
+      "breathingPreExitStillDurationMs": 120,
+      "breathingPreExitDipAndRiseDurationMs": 2200,
+      "breathingExitDurationMs": 180,
+      "blendMode": "src_over"
+    }
+  }
+}
